@@ -1,5 +1,6 @@
 <p align="center">
-<img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo"/>
+<img width="447" height="447" alt="filelock" src="https://github.com/user-attachments/assets/5af5466a-d052-48cd-92ef-cfad31b698a4" />
+
 </p>
 
 <h1>File Permissions(Network)</h1>
