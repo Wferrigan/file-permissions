@@ -2,8 +2,8 @@
 <img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo"/>
 </p>
 
-<h1>Managing Users(Azure)</h1>
-This tutorial shows how to manage users in Active Directory within Azure Virtual Machines.<br />
+<h1>File Permissions(Network)</h1>
+This tutorial shows how to manage access to files within the Network.<br />
 
 
 <h2>Environments and Technologies Used</h2>
@@ -28,7 +28,8 @@ This tutorial shows how to manage users in Active Directory within Azure Virtual
 <h2>Deployment and Configuration Steps</h2>
 
 <p>
-<img width="433" height="485" alt="adusercomp" src="https://github.com/user-attachments/assets/2d17a61c-812e-4f26-9a73-1d1ca853ce42" />
+<img width="972" height="583" alt="network2" src="https://github.com/user-attachments/assets/ce3f0f18-bd42-4575-929a-d6e275c16823" />
+
 
 
 </p>
@@ -38,7 +39,8 @@ The first step is to open up the active directory users and computers page from 
 <br />
 
 <p>
-<img width="430" height="486" alt="aduserfind" src="https://github.com/user-attachments/assets/a2c449af-fd17-4853-9f0e-7e0257325a7b" />
+<img width="552" height="88" alt="network3" src="https://github.com/user-attachments/assets/1087436b-a6f9-4d12-b847-b7f8c9e1b6e8" />
+
 
 </p>
 <p>
@@ -48,17 +50,45 @@ Right clicking the one with mini computers (Domain) will open a drop menu that y
 
 <p>
 
-<img width="559" height="609" alt="aduseroptions" src="https://github.com/user-attachments/assets/c1b5d5d9-6ecb-4c23-b2da-405d6893ec81" />
+<img width="976" height="699" alt="network4" src="https://github.com/user-attachments/assets/5afdc406-f2ad-4b5a-9dc4-80417ce0a855" />
+
 
 </p>
 <p>
 Searching for the name of the user will pop its name into the search results, which then you can right click or double click to open the users properties. Right clicking will give you a drop down menu for some short cuts to edit, delete, and communicate towards that User.
 </p>
 <br />
-<img width="489" height="840" alt="Screenshot 2026-12-14 211107" src="https://github.com/user-attachments/assets/5a09015e-4e9d-4230-99e9-5a1109d72703" />
+<img width="998" height="772" alt="network5" src="https://github.com/user-attachments/assets/ecebb3b0-69f7-4505-861e-6d557e465a2d" />
+
 
 </p>
+</p>
+<p>
+Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
+</p>
+
+
+<img width="693" height="425" alt="network6" src="https://github.com/user-attachments/assets/abdada2c-13ad-4f0b-9d04-7e5e6c10aae9" />
+
+<p>
 <p>
 This is the properties menu of the User where you are able to edit and review their information.
 </p>
 <br />
+<img width="562" height="397" alt="network7" src="https://github.com/user-attachments/assets/e1c8c142-2395-4c6f-8ed1-70b0e5d2c8a8" />
+
+</p>
+<p>
+Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
+</p>
+<br />
+
+<p>
+
+</p>
+<p>
+Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
+</p>
+<br />
+
+<p>
