@@ -11,8 +11,7 @@ This tutorial shows how to manage access to files within the Network.<br />
 
 - Microsoft Azure (Virtual Machines/Compute)
 - Remote Desktop
-- Active Directory Domain Services
-- Search Bar
+- File explorer
 
 <h2>Operating Systems Used </h2>
 
@@ -21,10 +20,10 @@ This tutorial shows how to manage access to files within the Network.<br />
 
 <h2>Deployment and Configuration Steps Overview </h2>
 
-- Step 1 : Opening Active Directory
-- Step 2 : Finding the User
-- Step 3 : Searching the Users account
-- Step 4 : Opening the properties 
+- Step 1 : Opening the file explorer
+- Step 2 : Creating a folder
+- Step 3 : Checking the properties of the folders
+- Step 4 : Changing the read and write access to the folder.
 
 <h2>Deployment and Configuration Steps</h2>
 
