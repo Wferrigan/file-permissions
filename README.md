@@ -35,7 +35,7 @@ This tutorial shows how to manage access to files within the Network.<br />
 
 </p>
 <p>
-The first step is to open up the active directory users and computers page from the search bar at the bottom of your screen. This allows you to access the users active directory.
+Open up the file manager and create some new folders.
 </p>
 <br />
 
@@ -45,7 +45,7 @@ The first step is to open up the active directory users and computers page from 
 
 </p>
 <p>
-Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
+There are 2 different permissions you could give to users or groups. Read access only, Read and Write access, or they could have no access.
 </p>
 <br />
 
@@ -56,7 +56,7 @@ Right clicking the one with mini computers (Domain) will open a drop menu that y
 
 </p>
 <p>
-Searching for the name of the user will pop its name into the search results, which then you can right click or double click to open the users properties. Right clicking will give you a drop down menu for some short cuts to edit, delete, and communicate towards that User.
+Right clicking the specific folder and selecting properties, shows you details about the folder and who has access to it under the Share tab.
 </p>
 <br />
 <img width="998" height="772" alt="network5" src="https://github.com/user-attachments/assets/ecebb3b0-69f7-4505-861e-6d557e465a2d" />
@@ -65,7 +65,7 @@ Searching for the name of the user will pop its name into the search results, wh
 </p>
 </p>
 <p>
-Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
+In the sharing tab click the share button.
 </p>
 
 
@@ -73,23 +73,16 @@ Right clicking the one with mini computers (Domain) will open a drop menu that y
 
 <p>
 <p>
-This is the properties menu of the User where you are able to edit and review their information.
+In the search bar you are able to type the username of the user you would like to give access too or the group name. Click add.
 </p>
 <br />
 <img width="562" height="397" alt="network7" src="https://github.com/user-attachments/assets/e1c8c142-2395-4c6f-8ed1-70b0e5d2c8a8" />
 
 </p>
 <p>
-Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
+Next to the user/group added they already have read access, and you can then edit it to give them no access or read and write access. 
 </p>
 <br />
 
 <p>
 
-</p>
-<p>
-Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
-</p>
-<br />
-
-<p>
